@@ -530,7 +530,7 @@ Features:
 - Uses relative paths — works on any static hosting provider
 
 Health Integration:
-- Run `/skill:arckit-health JSON=true` to generate docs/health.json
+- Run `/skill:arckit-health` to generate docs/health.json (every run writes it)
 - Re-run `/skill:arckit-pages` to display health data on the dashboard
 
 Deployment:
