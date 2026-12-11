@@ -404,7 +404,7 @@ Use the template at `.arckit/templates/sobc-template.md` as the structure. Fill 
 
 **CRITICAL - Token Efficiency**:
 
-To avoid exceeding Kimi output limits, you MUST use the following strategy:
+Save the document once, to the file, and reply with a summary:
 
 ### 1. Generate SOBC Document
 
@@ -416,7 +416,7 @@ Before writing the file, read `.arckit/references/quality-checklist.md` and veri
 
 **Use the Write tool** to create `projects/[PROJECT]/ARC-{PROJECT_ID}-SOBC-v${VERSION}.md` with the complete SOBC document.
 
-**DO NOT** output the full document in your response. This would exceed token limits.
+**DO NOT** output the full document in your response: it is in the file, and printing it as well doubles the output.
 
 ### 3. Show Summary Only
 
